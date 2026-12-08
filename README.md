@@ -5,6 +5,7 @@ Travaux pratiques SQL réalisés avec MySQL 8.
 | Dossier | Sujet |
 |---|---|
 | [TP1_Salesman](TP1_Salesman/) | Vendeurs, clients et commandes (jointures) |
+| [TP2_commandes](TP2_commandes/) | Clients et commandes (agrégats, UPDATE, ALTER, DELETE) |
 
 Chaque dossier contient :
 
